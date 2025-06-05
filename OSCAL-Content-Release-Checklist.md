@@ -1,7 +1,7 @@
 - [ ] Complete the review of all PRs that need to be merged into the release.
 - [ ] Ensure all desired features are merged into `develop`
 - [ ] Ensure `develop` is not behind `main`
-- [ ] PR `develop` to `main`.  This is important fro oscal-content so the artifacts get generated in `main `too.
+- [ ] PR `develop` to `main`.  This is important for `oscal-content` so the artifacts get generated in `main `too.
 - [ ] Verify no CI errors.
 - [ ] Merge `develop` to `main` after approval.
 - [ ] Verify no CI errors occurred during merge.
