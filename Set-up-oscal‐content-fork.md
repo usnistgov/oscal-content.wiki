@@ -1,5 +1,6 @@
 This page contains steps to set up your oscal-content fork.
 
+# Steps
 1. Fork [oscal-content](https://github.com/usnistgov/oscal-content/fork)
 <img width="832" height="529" alt="image" src="https://github.com/user-attachments/assets/4288470a-12a5-4c57-a71e-45f86ceb29de" />
 
@@ -24,43 +25,43 @@ git submodule update --init
 
 7. Go to the [OSCAL release page](https://github.com/usnistgov/OSCAL/releases) and check that the hash matches the latest version of OSCAL
 
-8. Initialize the remaining submodules with:
+8. Make sure you’re in the oscal submodule directory. Initialize the remaining submodules with:
 ```shell
 git submodule update --init —recursive
 ```
 
-9. Go back to build/
+9. Go back to `build/`
 
 10. `make dependencies`
 
 11. `make artifacts`
 
 
-## Errors when running make
+# Errors when running make
 After resolving the error with the solutions listed below, run `make dependencies` or `make artifacts` again to verify fix.
 
-### xmllint command not found
-#### Debian-based
+## xmllint command not found
+### Debian-based
 ```shell
 apt-get install libxml2-utils
 ```
 
-#### Mac
+### Mac
 ```shell
 brew install libxml2
 ```
 
-### mvn is not installed
+## mvn is not installed
 
-#### Mac
+### Mac
 ```shell
 brew install npm
 ```
 
-### yq: cannot execute binary file
+## yq: cannot execute binary file
 The yq binary file is automatically created when `make dependencies` is called. This error means it doesn't match your computer's architecture.
 
-#### Mac
+### Mac
 ```shell
 brew install yq
 ```
